@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#08090a">
-<meta name="description" content="GoldHobbang Transit — 공개 GitHub Pages 가운데 실제로 열리는 사이트를 미리보고 이동합니다.">
+<meta name="description" content="GoldHobbang Transit — 사이트로 배포된 포트폴리오 목록입니다.">
 <meta property="og:title" content="GoldHobbang — Transit">
-<meta property="og:description" content="코드 저장소가 아니라, 지금 열리는 페이지만 모은 통로.">
+<meta property="og:description" content="사이트로 배포된 포트폴리오 목록입니다">
 <meta property="og:type" content="website">
 <title>GoldHobbang — Transit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -62,6 +62,8 @@ main{position:relative;z-index:2}
 .inline-link:hover{color:var(--orange);transform:translateY(-2px)}
 .hub-status{margin:clamp(28px,4vw,48px) 0 18px;color:#c5c9c7;min-height:1.7em}
 .hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px;padding-bottom:clamp(90px,12vw,160px)}
+.hub-featured{padding-bottom:18px}
+.hub-featured .viewport iframe{inset:0;width:100%;height:100%;transform:none;pointer-events:none}
 .site-card{position:relative;min-width:0;padding:22px 20px 16px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
 .site-card::before{content:"";position:absolute;top:0;left:0;height:2px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .site-card:hover::before,.site-card:focus-within::before{transform:scaleX(1)}
@@ -131,12 +133,31 @@ main{position:relative;z-index:2}
     </div>
     <h1 class="hero-title" id="hub-heading"><span>OTHER</span><span class="second">SURFACES<span class="point">.</span></span></h1>
     <div class="hero-bottom">
-      <p class="hero-statement">코드 목록이 아니라,<br>지금 열리는 페이지만 둡니다.</p>
-      <p class="hero-note">공개 저장소를 브라우저에서 확인한 뒤, GitHub Pages 주소가 실제로 응답하는 사이트만 미리보기로 띄웁니다. 이 포트폴리오 자신은 빼 두었습니다.</p>
+      <p class="hero-statement">사이트로 배포된 포트폴리오 목록입니다</p>
+      <p class="hero-note">PocVault와 공개 저장소에서 확인된 GitHub Pages를 미리보고 바로 열 수 있습니다. 이 포트폴리오 자신은 빼 두었습니다.</p>
     </div>
     <p class="hub-status meta" id="hub-status" role="status">공개 저장소를 확인하는 중</p>
   </section>
   <div class="inner">
+    <section class="hub-grid hub-featured" aria-label="직접 등록된 포트폴리오">
+      <article class="site-card" data-site="PocVault" aria-labelledby="pocvault-heading">
+        <div class="site-head">
+          <span class="site-no" aria-hidden="true">↗</span>
+          <div class="site-titles">
+            <h2 id="pocvault-heading">PocVault</h2>
+            <p>텍스트 메모와 링크를 태그로 모으고 검색하는 개인 클립보드.</p>
+          </div>
+          <span class="meta site-lang">VERCEL</span>
+        </div>
+        <div class="viewport">
+          <iframe src="https://pocvault.vercel.app/" title="PocVault 공개 첫 화면 미리보기" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts" credentialless tabindex="-1"></iframe>
+        </div>
+        <div class="site-foot">
+          <a class="site-url" href="https://pocvault.vercel.app/" target="_blank" rel="noopener noreferrer">pocvault.vercel.app</a>
+          <a class="inline-link" href="https://pocvault.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="PocVault 열기 (새 탭)">OPEN ↗</a>
+        </div>
+      </article>
+    </section>
     <div class="hub-grid" id="hub-grid" aria-live="polite" aria-busy="true"></div>
   </div>
 </main>
